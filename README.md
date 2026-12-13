@@ -254,3 +254,7 @@ For [multiple people](#multiple-people--profiles), add the equivalent
 `_2`, `_3`, ... secrets (`SIMKL_ACCESS_TOKEN_2`, `POPFEED_IDENTIFIER_2`,
 `POPFEED_PASSWORD_2`, ...) and add matching `env:` entries for them in
 the `Run sync` step of `sync.yml`, next to the existing ones.
+
+## License
+
+[MIT](LICENSE)
